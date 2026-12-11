@@ -1,11 +1,31 @@
+/* Tables */
 table, th, td{
-    border: 1px solid deeppink;
+    border: 1px solid #b65c91;
     border-collapse: collapse
 }
 
 th, td {
-    padding: 8px;
+    padding: 12px;
 }
     body {
     background-color: palegreen;
+        color: #443733;
+        font-family: Arial, sans-serif;
+        max-width: 850px;
+        margin: 40px auto;
+        padding: 30px;
+}
+
+/* Headings */
+h1, h2{
+    color: #b65c91;
+}
+
+/* Links */
+a{
+    color: #b65c91;
+    margin-right: 12px;
+}
+a:hover{
+    color: #713e69;
 }
