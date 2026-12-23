@@ -1,6 +1,6 @@
 /* Tables */
 table, th, td{
-    border: 1px solid #b65c91;
+    border: 1px solid #702a5a;
     border-collapse: collapse
 }
 
@@ -8,7 +8,7 @@ th, td {
     padding: 12px;
 }
     body {
-    background-color: palegreen;
+    background-color: #212e5e;
         color: #443733;
         font-family: Arial, sans-serif;
         max-width: 850px;
@@ -18,14 +18,14 @@ th, td {
 
 /* Headings */
 h1, h2{
-    color: #b65c91;
+    color: #702A5A;
 }
 
 /* Links */
 a{
-    color: #b65c91;
+    color: #702A5A;
     margin-right: 12px;
 }
 a:hover{
-    color: #713e69;
+    color: #702A5A;
 }
